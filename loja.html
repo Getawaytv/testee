@@ -1,119 +1,162 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title></title>
-  <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA VI | Loja</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
 
-  <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="#">it!</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
-        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="/index.html">inicio</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="loja.html">Loja</a>
-          </li>
+            <a class="navbar-brand" href="index.html">GTA VI</a>
 
-        </ul>
-        <form class="d-flex" role="search">
-          <input class="form-control me-2" type="digite o que você procura" placeholder="digite o que você procura"
-            aria-label="digite o que você procura" />
-          <button class="btn btn-outline-success" type="submit">Pesquisar
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-          </button>
-        </form>
-      </div>
-    </div>
-  </nav>
+            <div class="collapse navbar-collapse" id="menu">
 
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Início</a>
+                    </li>
 
-  <img src="imagens/it4.png" alt="">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="loja.html">Loja</a>
+                    </li>
+                </ul>
 
+                <a href="index.html" class="btn btn-outline-light">
+                    Voltar
+                </a>
 
+            </div>
+        </div>
+    </nav>
 
+    <!-- BANNER DA LOJA -->
+    <section class="loja-banner">
 
-  <div class="cards">
+        <div>
+            <p>ROCKSTAR GAMES</p>
+            <h1>GTA VI <span>STORE</span></h1>
+            <p>Escolha sua edição e prepare-se para Vice City.</p>
+        </div>
 
-    <div class="card" style="width: 18rem;">
-      <img src="imagens/caneca.png" style="width: 300px;" class="card-img-top" alt="...">
-      <div class="card-body">
-        <h5 class="card-title">caneca Pennywise</h5>
-        <p class="card-text">R$ 29,99
-        </p>
-        <a href="#" class="btn btn-primary">Ler mais</a>
-      </div>
-    </div>
+    </section>
 
+    <!-- PRODUTOS -->
+    <main class="container loja-container">
 
-    <div class="card" style="width: 18rem;">
-      <img src="imagens/casaco.png" style="width: 300px;" class="card-img-top" alt="...">
-      <div class="card-body">
-        <h5 class="card-title">caneca Pennywise</h5>
-        <p class="card-text">R$ 59,99
-        </p>
-       <p class="card-text">caneca linda
-        </p>
-        <a href="#" class="btn btn-primary">Ler mais</a>
-      </div>
-    </div>
+        <div class="section-title">
+            <p>DISPONÍVEL AGORA</p>
+            <h2>ESCOLHA SUA EDIÇÃO</h2>
+        </div>
 
+        <div class="cards">
 
-    <div class="card" style="width: 18rem;">
-      <img src="imagens/funkoit.png" style="width: 300px;" class="card-img-top" alt="...">
-      <div class="card-body">
-        <h5 class="card-title">funko pop Pennywise</h5>
-        <p class="card-text">R$ 77,99
-        </p>
-        <p class="card-text">dadad
-        </p>
-        <a href="#" class="btn btn-primary">Ler mais</a>
-      </div>
-    </div>
+            <!-- STANDARD -->
+            <div class="card">
 
+                <img src="imagens/CAPA" class="card-img-top" alt="GTA VI Standard">
 
-    <div class="card" style="width: 18rem;">
-      <img src="imagens/livro.png" style="width: 300px;" class="card-img-top" alt="...">
-      <div class="card-body">
-        <h5 class="card-title">livro it a coisa</h5>
-        <p class="card-text">R$ 100,00
-        </p>
-        <a href="#" class="btn btn-primary">Ler mais</a>
-      </div>
-    </div>
+                <div class="card-body">
 
+                    <span class="edition">STANDARD EDITION</span>
 
-    <div class="card" style="width: 18rem;">
-      <img src="imagens/lego.png" style="width: 300px;" class="card-img-top" alt="...">
-      <div class="card-body">
-        <h5 class="card-title">lego Pennywise</h5>
-        <p class="card-text">R$ 249,99
-        </p>
-        <a href="#" class="btn btn-primary">Ler mais</a>
-      </div>
-    </div>
+                    <h5 class="card-title">GTA VI Standard Edition</h5>
 
-  </div>
+                    <p class="card-text">
+                        Tenha acesso à experiência completa de GTA VI.
+                    </p>
 
+                    <h3 class="price">R$ 449,90</h3>
 
+                    <button class="btn btn-gta w-100" onclick="comprarGTA('standard')">
+                        COMPRAR AGORA
+                    </button>
 
+                </div>
+            </div>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-    crossorigin="anonymous"></script>
+            <!-- Área de pagamento PayPal -->
+            <div id="paypal-checkout"></div>
+
+            <!-- ULTIMATE -->
+            <div class="card">
+
+                <img src="imagens/CAPA" class="card-img-top" alt="GTA VI Ultimate">
+
+                <div class="card-body">
+
+                    <span class="edition">ULTIMATE EDITION</span>
+
+                    <h5 class="card-title">GTA VI Ultimate Edition</h5>
+
+                    <p class="card-text">
+                        Edição especial com conteúdos e bônus exclusivos.
+                    </p>
+
+                    <h3 class="price">R$ 549,90</h3>
+
+                    <button class="btn btn-gta w-100" onclick="comprarGTA('Ultimate')">
+                        COMPRAR AGORA
+                    </button>
+                </div>
+            </div>
+
+            <div id="paypal-checkout"></div>
+
+            <!-- UPGRADE -->
+            <div class="card">
+
+                <img src="imagens/CAPA" class="card-img-top" alt="Upgrade GTA VI">
+
+                <div class="card-body">
+
+                    <span class="edition">UPGRADE</span>
+
+                    <h5 class="card-title">Melhoria Ultimate</h5>
+
+                    <p class="card-text">
+                        Atualize sua Standard Edition e desbloqueie os bônus da versão Ultimate.
+                    </p>
+
+                    <h3 class="price">R$ 100,00</h3>
+
+                    <button class="btn btn-gta w-100" onclick="comprarGTA('standard')">
+                        COMPRAR AGORA
+                    </button>
+                </div>
+            </div>
+
+            <div id="paypal-checkout"></div>
+        </div>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <h3>GRAND THEFT AUTO VI</h3>
+        <p>© 2026 - Projeto desenvolvido para fins educacionais.</p>
+        <p>Não afiliado à Rockstar Games.</p>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js"></script>
+
+<script src="pagamentos.js"></script>
+<script src="animacoes.js"></script>
 </body>
 
 </html>

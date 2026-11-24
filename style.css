@@ -1,167 +1,363 @@
-/* FUNDO GERAL */
-body{
-    background: linear-gradient(to bottom, #000000, #1a0000, #300000);
-    font-family: 'Trebuchet MS', sans-serif;
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
     color: white;
+    font-family: Arial, Helvetica, sans-serif;
     overflow-x: hidden;
+ 
 }
 
-/* NAVBAR */
-.navbar{
-    background: rgba(0,0,0,0.95) !important;
-    border-bottom: 2px solid darkred;
-    box-shadow: 0 0 20px red;
+.cidade {
+    position: relative;
+    width: 100%;
+    top: 50px;
 }
 
-.navbar-brand{
-    color: red !important;
-    font-size: 28px;
+.cidade img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    filter: brightness(40%);
+    opacity:1.5
+}
+
+.cidade p {
+    position: absolute;
+    top: 250px;
+    left: 200px;
+    right: 35px;
+
+    font-size: 35px;
     font-weight: bold;
-    text-shadow: 0 0 10px red;
+
+    background: linear-gradient(
+        90deg,
+        #d94f83,
+        #e98283,
+        #f3b078
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+/* NAVBAR */
+
+.navbar {
+    background: rgba(5, 5, 5, 0.97) !important;
+    padding: 18px 0;
+    border-bottom: 1px solid #292929;
 }
 
-.nav-link{
-    color: white !important;
+.navbar-brand {
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #f4a0c9 !important;
+}
+
+.nav-link {
+    color: #ccc !important;
+    margin: 0 15px;
+    font-size: 14px;
+    text-transform: uppercase;
     transition: 0.3s;
 }
 
-.nav-link:hover{
-    color: red !important;
-    text-shadow: 0 0 10px red;
+.nav-link:hover,
+.nav-link.active {
+    color: #f4a0c9 !important;
+}
+
+/* BOTÕES */
+
+.btn-gta {
+    background: linear-gradient(90deg, #e68bbd, #f5a76b);
+    color: #111;
+    border: none;
+    font-weight: bold;
+    padding: 11px 22px;
+    transition: 0.3s;
+}
+
+.btn-gta:hover {
+    background: white;
+    color: black;
+    transform: translateY(-3px);
+}
+
+/* HERO PRINCIPAL */
+
+.hero {
+    min-height: 1050px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background:
+        linear-gradient(90deg, rgba(0,0,0,0.85), transparent),
+        url("imagens/imagens2.0.png") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-subtitle {
+    color: #f3a0c9;
+    letter-spacing: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 9vw, 100px);
+    font-weight: 900;
+    line-height: 0.9;
+    margin: 20px 0;
+    letter-spacing: -3px;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #f39bc8, #f5ae70);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero-description {
+    font-size: 17px;
+    color: #ddd;
+    margin-bottom: 30px;
 }
 
 /* CARROSSEL */
-.carousel{
-    margin-top: 10px;
-    border-top: 3px solid red;
-    border-bottom: 3px solid red;
-    box-shadow: 0 0 40px darkred;
+
+.carousel {
+    margin: 0;
 }
 
-.carousel img{
+.carousel img {
     height: 1050px;
     object-fit: cover;
-    filter: brightness(60%);
+    filter: brightness(75%);
 }
 
-/* CARD */
+/* BANNER DA LOJA */
 
-.cards-container{
+.loja-banner {
+    min-height: 1000px;
     display: flex;
-    gap: 20px;
     justify-content: center;
-    align-items: flex-start;
-    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.8)),
+        url("imagens/gta-6-1.jpg") center/cover no-repeat;
 }
 
-.card{
-    margin: 50px auto;
-    background: rgba(0,0,0,0.9);
-    border: 2px solid darkred;
-    border-radius: 20px;
-    overflow: hidden;
-    box-shadow: 0 0 30px red;
-    transition: 0.4s;
+.loja-banner h1 {
+    font-size: clamp(45px, 8vw, 85px);
+    font-weight: 900;
+    letter-spacing: 3px;
 }
 
-.card:hover{
-    transform: scale(1.03);
-    box-shadow: 0 0 50px crimson;
+.loja-banner h1 span {
+    color: #f3a0c9;
 }
 
-.card img{
-    width: 100% !important;
-    height: 250px;
-    object-fit: cover;
-    filter: brightness(70%);
+.loja-banner p {
+    color: #ddd;
+    letter-spacing: 3px;
 }
 
-.card-title{
-    color: red;
-    font-size: 26px;
-    text-shadow: 0 0 10px crimson;
+/* TÍTULO DA LOJA */
+
+.loja-container {
+    padding-top: 70px;
+    padding-bottom: 80px;
 }
 
-.card-text{
-    color: #ffffff;
-    line-height: 1.6;
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
 }
 
-/* BOTÃO */
-.btn-primary{
-    background: darkred;
-    border: none;
-    transition: 0.3s;
+.section-title p {
+    color: #f3a0c9;
+    font-size: 13px;
+    letter-spacing: 5px;
+}
+
+.section-title h2 {
+    font-size: 35px;
     font-weight: bold;
-}
-
-.btn-primary:hover{
-    background: red;
-    box-shadow: 0 0 20px red;
-    transform: scale(1.05);
-}
-
-/* EFEITO DE SANGUE NO TOPO */
-body::before{
-    content: "";
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 120px;
-    background: url('https://i.imgur.com/Z6X9Y2P.png');
-    background-size: cover;
-    opacity: 0.4;
-    pointer-events: none;
-}
-
-/* SCROLLBAR */
-::-webkit-scrollbar{
-    width: 10px;
-}
-
-::-webkit-scrollbar-track{
-    background: black;
-}
-
-::-webkit-scrollbar-thumb{
-    background: darkred;
-    border-radius: 10px;
-}
-
-::-webkit-scrollbar-thumb:hover{
-    background: red;
-}
-
-/* TEXTO ASSUSTADOR */
-h1, h2, h3, h4, h5{
     letter-spacing: 2px;
 }
 
-/* ANIMAÇÃO LEVE */
-.card,
-.navbar,
-.btn-primary{
-    animation: pulse 3s infinite;
+/* CARDS */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
 }
 
-@keyframes pulse{
-    0%{
-        box-shadow: 0 0 10px darkred;
-    }
-
-    50%{
-        box-shadow: 0 0 25px red;
-    }
-
-    100%{
-        box-shadow: 0 0 10px darkred;
-    }
+.card {
+    width: 320px;
+    background: #111;
+    color: white;
+    border: 1px solid #303030;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.4s;
 }
 
-.cards{
-display: flex;
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #ed9fc5;
+    box-shadow: 0 15px 40px rgba(237, 159, 197, 0.15);
+}
 
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
 
+.card-body {
+    padding: 25px;
+}
+
+.edition {
+    color: #f3a0c9;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.card-title {
+    font-size: 21px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.card-text {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 70px;
+}
+
+.price {
+    font-size: 27px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* OFFCANVAS */
+
+.offcanvas {
+    background: #111;
+    color: white;
+}
+
+.offcanvas .btn-close {
+    filter: invert(1);
+}
+
+.offcanvas input {
+    background: #222;
+    color: white;
+    border: 1px solid #444;
+}
+
+.offcanvas input:focus {
+    background: #222;
+    color: white;
+    border-color: #ed9fc5;
+    box-shadow: none;
+}
+
+.offcanvas label {
+    margin-bottom: 8px;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #050505;
+    border-top: 1px solid #292929;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+footer h3 {
+    color: #f3a0c9;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+footer p {
+    color: #777;
+    font-size: 12px;
+    margin: 8px 0;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #bd729b;
+    border-radius: 10px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 500px;
+        padding: 50px 7%;
+        background-position: center;
+    }
+
+    .carousel img {
+        height: 350px;
+    }
+
+    .cards {
+        gap: 25px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .loja-banner {
+        min-height: 280px;
+    }
+
+    .section-title h2 {
+        font-size: 25px;
+    }
 
 }
